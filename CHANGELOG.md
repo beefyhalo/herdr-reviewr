@@ -8,6 +8,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 - **Gitea in the PR tab**: pull requests on gitea.com, or one self-hosted instance set with `gitea_host`, through the `tea` CLI: state, checks (Gitea Actions included), reviews, comments, and review threads.
+- **`auto_close` quits reviewr once the last other pane leaves its workspace**, so herdr drops a worktree's space when your agent moves out or quits. Never with a comment unsent or a dialog or search open, and a reviewr that starts alone stays. Off by default.
 
 ## [0.52.2] — 2026-11-15
 
